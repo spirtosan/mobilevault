@@ -1,0 +1,35 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+
+# Never commit real vaults or backups
+*.vault
+*.vault.bak
+*.vault.tmp
+*.pvault
+
+# OS
+.DS_Store
+Thumbs.db
+*.tgz
+__pycache__/
+.kotlin/
+
+# Internal working notes (kept locally and in the private history repo)
+docs/CLAUDE_CODE_TASK_*.md
+docs/CODE_REVIEW_*.md
+docs/DECISIONS.md
+docs/HANDOFF.md
+docs/SERVER_CHECK.md
+docs/STATUS.md
